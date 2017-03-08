@@ -19,3 +19,6 @@ apt-get will ask you which player backend you want to install when installing th
 
 # Gentoo
 The Gentoo package offers USE flags which can be used to build any of the player backends when building the main package. Check them out [here](https://github.com/TorArneThune/gnome-twitch-ebuild/blob/master/metadata.xml)
+
+# Microsoft Windows
+Due to the nature of cross-compiling it is very difficult to get software to work with drivers across multiple platforms. Therefore currently only the GStreamer-Cairo backend is guaranteed to work and is include by default in the installer.
