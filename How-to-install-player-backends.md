@@ -1,5 +1,21 @@
+# Info about the player backends
+* **GStreamer-Cairo** Uses the GStreamer for decoding the stream and Cairo  for rendering (done in software). Most compatible out of all the player backends but can sometimes stutter/drop frames/etc when the CPU is under load or trying to render a high resolution stream.
+* **GStreamer-OpenGL** Again uses GStreamer, but instead uses OpenGL for rendering (done in hardware). A much better choice if you're hardware is compatible. You should experience virtually no lag and the stream should be rendered smoothly.
+* **GStreamer-Clutter** Similar to GStreamer-OpenGL but uses Clutter (done in hardware) to do the rendering which internally also uses OpenGL. You can try this if you are having problems with the GStreamer-OpenGL but otherwise they should offer similar performance.
+* **MPV-OpenGL** Dumps the GStreamer dependency which can be a bit clunky on non GNOME systems. Still uses OpenGL to do the rendering (done in hardware) but opts for MPV when decoding the stream.
+
 # Arch linux
 Simply install one of the following packages:
 * [gnome-twitch-player-backend-gstreamer-cairo-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo-git/)
 * [gnome-twitch-player-backend-gstreamer-opengl-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl-git/)
 * [gnome-twitch-player-backend-mpv-opengl-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl-git/)
+
+# Debian
+apt-get will ask you which player backend you want to install when installing the main gnome-twitch package and pick the GStreamer-Cairo one if none are chosen. However you are also able to easily install one of the packages listed below should you want to use another one.
+* [gnome-twitch-player-backend-gstreamer-cairo](https://packages.debian.org/unstable/gnome-twitch-player-backend-gstreamer-cairo)
+* [gnome-twitch-player-backend-gstreamer-opengl](https://packages.debian.org/unstable/gnome-twitch-player-backend-gstreamer-opengl)
+* [gnome-twitch-player-backend-gstreamer-clutter](https://packages.debian.org/unstable/gnome-twitch-player-backend-gstreamer-clutter)
+* [gnome-twitch-player-backend-mpv-opengl](https://packages.debian.org/unstable/gnome-twitch-player-backend-mpv-opengl)
+
+# Gentoo
+The Gentoo package offers USE flags which can be used to build any of the player backends when building the main package. Check them out [here](https://github.com/TorArneThune/gnome-twitch-ebuild/blob/master/metadata.xml)
