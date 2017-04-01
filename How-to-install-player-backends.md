@@ -6,9 +6,10 @@
 
 # Arch linux
 Simply install one of the following packages:
-* [gnome-twitch-player-backend-gstreamer-cairo-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo-git/)
-* [gnome-twitch-player-backend-gstreamer-opengl-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl-git/)
-* [gnome-twitch-player-backend-mpv-opengl-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl-git/)
+* [gnome-twitch-player-backend-gstreamer-cairo](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo-git/)) 
+* [gnome-twitch-player-backend-gstreamer-opengl](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl-git/))
+* [gnome-twitch-player-backend-gstreamer-clutter](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-clutter/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-clutter-git/))
+* [gnome-twitch-player-backend-mpv-opengl](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl-git/))
 
 # Debian
 apt-get will ask you which player backend you want to install when installing the main gnome-twitch package and pick the GStreamer-Cairo one if none are chosen. However you are also able to easily install one of the packages listed below should you want to use another one.
