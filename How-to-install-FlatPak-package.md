@@ -1,5 +1,13 @@
 Install Flatpak >= 0.6.13: http://flatpak.org/getting.html
 
+For the stable releases:
+```
+flatpak remote-add flathub http://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub com.vinszent.GnomeTwitch
+```
+
+For the development releases:
+
 ```sh
 flatpak install --from https://dl.tingping.se/flatpak/gnome-twitch.flatpakref
 ```
