@@ -4,6 +4,29 @@
 * **GStreamer-Clutter** Similar to GStreamer-OpenGL but uses Clutter (done in hardware) to do the rendering which internally also uses OpenGL. You can try this if you are having problems with the GStreamer-OpenGL but otherwise they should offer similar performance.
 * **MPV-OpenGL** Dumps the GStreamer dependency which can be a bit clunky on non GNOME systems. Still uses OpenGL to do the rendering (done in hardware) but opts for MPV when decoding the stream.
 
+# From source
+## Root install
+``` shell
+meson build \
+    -Dbuild-executable=false \
+    -Dbuild-player-backends=${PLAYER_BACKENDS_YOU_WANT}
+sudo ninja -C build install
+```
+
+**Note:** `${PLAYER_BACKENDS_YOU_WANT}` should be replaced with a
+comma separated list of
+`gstreamer-opengl,gstreamer-cairo,gstreamer-clutter,mpv-opengl`, for
+example `-Dbuild-player-backends=gstreamer-cairo,mpv-opengl`
+
+## Local install
+``` shell
+meson build --prefix=$HOME/.local --libdir=share \
+    -Dbuild-executable=false \
+    -Dbuild-player-backends=${PLAYER_BACKENDS_YOU_WANT}
+ninja -C build install
+```
+
+
 # Arch linux
 Simply install one of the following packages:
 * [gnome-twitch-player-backend-gstreamer-cairo](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo-git/)) 
