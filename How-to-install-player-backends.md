@@ -27,12 +27,21 @@ ninja -C build install
 ```
 
 
-# Arch linux
-Simply install one of the following packages:
-* [gnome-twitch-player-backend-gstreamer-cairo](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo-git/)) 
-* [gnome-twitch-player-backend-gstreamer-opengl](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl-git/))
-* [gnome-twitch-player-backend-gstreamer-clutter](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-clutter/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-clutter-git/))
-* [gnome-twitch-player-backend-mpv-opengl](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl/) ([git version](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl-git/))
+# Arch Linux
+The [gnome-twitch](https://www.archlinux.org/packages/community/x86_64/gnome-twitch/) package comes with support for all player backends. You need to install the packages for the backend you want to use yourself.
+
+| Backend            | Package(s)  |
+| ------------------ | ------------- |
+| GStreamer-Cairo    | gstreamer gst-libav gst-plugins-base gst-plugins-good gst-plugins-bad                          |
+| GStreamer-OpenGL   | gstreamer gst-libav gst-plugins-base gst-plugins-good gst-plugins-bad                          |
+| GStreamer-Clutter  | gstreamer gst-libav gst-plugins-base gst-plugins-good gst-plugins-bad clutter-gst clutter-gtk  |
+| MPV-OpenGL         | mpv                                                                                            |
+
+For the [gnome-twitch-git](https://aur.archlinux.org/packages/gnome-twitch-git/)<sup>AUR</sup> package instead you  need to install one of the following packages to add support for that player backend:
+* [gnome-twitch-player-backend-gstreamer-cairo-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-cairo-git/)<sup>AUR</sup>
+* [gnome-twitch-player-backend-gstreamer-opengl-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-opengl-git/)<sup>AUR</sup>
+* [gnome-twitch-player-backend-gstreamer-clutter-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-gstreamer-clutter-git/)<sup>AUR</sup>
+* [gnome-twitch-player-backend-mpv-opengl-git](https://aur.archlinux.org/packages/gnome-twitch-player-backend-mpv-opengl-git/)<sup>AUR</sup>
 
 # Debian
 apt-get will ask you which player backend you want to install when installing the main gnome-twitch package and pick the GStreamer-Cairo one if none are chosen. However you are also able to easily install one of the packages listed below should you want to use another one.
